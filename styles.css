@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f5f7fb;
+    color: #222;
+}
+
+/* Header */
+.main-header {
+    background: linear-gradient(135deg, #4f8cff, #7ad6ff);
+    color: white;
+    text-align: center;
+    padding: 30px 10px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.main-header p {
+    margin: 8px 0 15px;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 20px;
+    padding: 5px 12px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.top-nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+    transform: translateY(-1px);
+}
+
+/* Sections */
+.section {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.section h2 {
+    margin-top: 0;
+}
+
+.section-intro {
+    margin-top: 0;
+    color: #555;
+}
+
+/* Before / After */
+.before-after-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.card {
+    flex: 1 1 250px;
+    background-color: #f9fbff;
+    border-radius: 10px;
+    padding: 12px 14px;
+    border: 1px solid #dde6ff;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.before-card {
+    border-right: 4px solid #ff9f9f;
+}
+
+.after-card {
+    border-right: 4px solid #8fe39a;
+}
+
+#toggle-view-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 8px 18px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid #4f8cff;
+    background-color: white;
+    color: #4f8cff;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#toggle-view-btn:hover {
+    background-color: #4f8cff;
+    color: white;
+}
+
+/* Tech cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.tech-card {
+    background-color: #f5fbf6;
+    border-radius: 10px;
+    padding: 10px 12px;
+    border: 1px solid #cbe9d0;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s, background-color 0.2s;
+}
+
+.tech-card h3 {
+    margin: 0 0 4px;
+}
+
+.tech-card p {
+    margin: 0;
+    color: #555;
+}
+
+.tech-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    background-color: #e7fbe9;
+}
+
+.tech-description-box {
+    margin-top: 18px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background-color: #f0f4ff;
+    border: 1px solid #c9d6ff;
+    min-height: 40px;
+}
+
+/* Table example */
+.concepts-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    text-align: right;
+}
+
+.concepts-table th,
+.concepts-table td {
+    border: 1px solid #333;
+    padding: 8px;
+}
+
+/* כל הטבלה ירוקה בהירה */
+.concepts-table tr {
+    background-color: #ccffcc;
+}
+
+.buttons-wrapper {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.buttons-wrapper button {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid #4f8cff;
+    background-color: white;
+    color: #4f8cff;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.buttons-wrapper button:hover {
+    background-color: #4f8cff;
+    color: white;
+}
+
+/* Cloud & GitHub list */
+.steps-list {
+    list-style: none;
+    padding-right: 18px;
+}
+
+.steps-list li {
+    margin-bottom: 6px;
+    position: relative;
+}
+
+.steps-list li::before {
+    content: "✔";
+    position: absolute;
+    right: -18px;
+    color: #4f8cff;
+}
+
+/* Summary */
+.thanks-text {
+    font-weight: bold;
+    margin-top: 16px;
+    text-align: center;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    .section {
+        margin: 16px;
+        padding: 16px;
+    }
+
+    .top-nav {
+        gap: 8px;
+    }
+
+    .top-nav a {
+        font-size: 0.8rem;
+        padding: 4px 10px;
+    }
+}
